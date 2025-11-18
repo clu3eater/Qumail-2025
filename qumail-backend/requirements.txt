@@ -1,0 +1,67 @@
+# Core FastAPI framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+sqlalchemy>=2.0.36
+alembic==1.13.0
+pydantic>=2.10.0
+pydantic-settings>=2.1.0
+
+# Cryptography and security
+cryptography==41.0.7
+# liboqs-python==0.14.1  # Commented out - optional post-quantum crypto, has installation issues on Windows
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+pyopenssl==23.3.0
+
+# HTTP and networking
+python-multipart==0.0.6
+aiohttp==3.9.1
+httpx==0.25.2
+requests==2.31.0
+
+# Google API integration
+google-auth-oauthlib==1.1.0
+google-auth-httplib2==0.1.1
+google-api-python-client==2.110.0
+google-auth==2.24.0
+
+# Email handling
+aiosmtplib==3.0.1
+aioimaplib==1.0.1
+email-validator==2.1.0
+
+# Configuration and environment
+python-dotenv==1.0.0
+environs==10.0.0
+
+# Database drivers (SQLite is built-in, asyncpg optional for PostgreSQL)
+# asyncpg==0.29.0  # Commented out - not compatible with Python 3.14 yet
+aiosqlite>=0.19.0  # Use SQLite instead
+
+# Additional security dependencies
+pynacl==1.5.0
+ecdsa==0.18.0
+hkdf==0.0.3
+
+# Utilities
+python-dateutil==2.8.2
+pytz==2023.3
+numpy>=1.26.0
+scipy>=1.11.4
+psutil>=5.9.0
+
+# Development and testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+black==23.11.0
+isort==5.12.0
+bandit==1.7.5
+
+# Monitoring and logging
+structlog==23.2.0
+sentry-sdk==1.38.0
+
+# Build tools
+setuptools>=69.0.0
+wheel>=0.42.0
+pip>=23.3.0

@@ -1,0 +1,19 @@
+# Dependency directories
+node_modules/
+
+# Frontend build artifacts
+qumail-frontend/dist/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local databases and logs
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
